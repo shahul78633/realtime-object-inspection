@@ -1,0 +1,7 @@
+{
+  "name": "VisionGuard AI - Object Detection",
+  "description": "A high-performance real-time object detection system using local AI processing to identify specific objects like damaged solar panels through webcam feeds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
